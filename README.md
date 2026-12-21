@@ -136,19 +136,13 @@ curl http://localhost:3500/
 # 2. Encurtar um link via POST com apelido personalizado (alias)
 curl -X POST http://localhost:3500/encurtar \
   -H "Content-Type: application/json" \
-  -d '{"url": "[https://github.com/AliceSilva2012/nexsteam](https://github.com/AliceSilva2012/nexsteam)", "alias": "nexsteam"}'
+  -d '{"url": "https://github.com/AliceSilva2012/nexsteam", "alias": "nexsteam"}'
 
 # 3. Encurtar um link via GET (também funciona direto no navegador)
-curl "http://localhost:3500/encurtar?url=[https://github.com/AliceSilva2012/nexsteam](https://github.com/AliceSilva2012/nexsteam)"
+curl "http://localhost:3500/encurtar?url=https://github.com/AliceSilva2012/nexsteam"
 
 # 4. Testar bloqueio de domínio não permitido (retorna erro 400)
-curl "http://localhost:3500/encurtar?url=[https://google.com](https://google.com)"
-
-# 5. Listar todos os links salvos e contagem de cliques
-curl http://localhost:3500/links
-
-# 6. Remover um link pelo código/alias
-curl -X DELETE http://localhost:3500/links/nexsteam
+curl "http://localhost:3500/encurtar?url=https://google.com"
 ```
 
 </details>
@@ -189,6 +183,7 @@ encurtador-links/
 ├── package-lock.json
 ├── README.md
 ├── server.js        # Servidor Express e rotas da API
+├── LICENSE
 └── .gitignore
 ```
 
