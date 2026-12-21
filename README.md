@@ -84,7 +84,7 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
 
 1. **Clone este repositório:**
    ```bash
-   git clone [https://github.com/AliceSilva2012/encurtador-links.git](https://github.com/AliceSilva2012/encurtador-links.git)
+   git clone https://github.com/AliceSilva2012/encurtador-links.git
    ```
 
 2. **Acesse a pasta do projeto:**
