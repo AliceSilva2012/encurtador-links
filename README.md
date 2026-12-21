@@ -117,7 +117,7 @@ Com o servidor `node server.js` rodando em uma aba do terminal, abra outra aba n
 node cli.js
 ```
 
-Quando aparecer o prompt `Cole o link do GitHub/deploy:`, basta colar **apenas o link** (ex.: `https://portfolio-web-neon-one.vercel.app/`) e pressionar **Enter**.
+Quando aparecer o prompt `Cole o link do GitHub/deploy:`, basta colar **apenas o link** (ex.: `https://um-link-gigantesco-gigante-mesmo.vercel.app/`) e pressionar **Enter**.
 
 ---
 
