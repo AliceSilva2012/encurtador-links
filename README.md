@@ -5,6 +5,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20Pro-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 > Uma API REST de encurtador de links focada em desenvolvedores, construída com **Node.js** e **Express.js**, com validação por *whitelist* de domínios (`GitHub`, `Vercel`, `Netlify`, `Render` e `Railway`), suporte a apelido personalizado (`alias`), contador de cliques, persistência local em JSON (`dados.json`) e um script CLI (`cli.js`) para testes rápidos no terminal.
 
@@ -190,6 +191,12 @@ encurtador-links/
 ├── server.js        # Servidor Express e rotas da API
 └── .gitignore
 ```
+
+---
+
+## 📝 Licença
+
+Este projeto está sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
 
 ---
 
