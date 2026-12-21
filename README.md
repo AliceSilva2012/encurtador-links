@@ -110,7 +110,7 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
 
 ---
 
-### 💻 Como Usar com o `cli.js` (Mais Rápido)
+### 💻 Como Usar com o `cli.js` (No terminal do seu editor de código)
 
 Com o servidor `node server.js` rodando em uma aba do terminal, abra outra aba na pasta do projeto e execute:
 
