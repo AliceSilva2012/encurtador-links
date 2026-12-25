@@ -124,7 +124,7 @@ Quando aparecer o prompt `Cole o link do GitHub/deploy:`, basta colar **apenas o
 
 ### 🧪 Como Testar os Endpoints (`curl` e Navegador)
 
-Com o servidor rodando localmente (`node server.js`), você também pode testar as rotas diretamente pelo terminal ou navegador:
+Com o servidor rodando localmente (`node server.js`), você também pode testar as rotas diretamente pelo terminal ou navegador: (Os links nos comandos são um exemplo de um outro projeto meu, o [Nexsteam](https://github.com/AliceSilva2012/nexsteam))
 
 <details>
 <summary><b>⚡️ Ver comandos <code>curl</code> para testar a API</b></summary>
