@@ -158,13 +158,6 @@ curl "http://localhost:3500/encurtar?url=https://google.com"
   - Manipulação de arrays (`find`, `findIndex`, `some`, `push`, `splice`) para CRUD em memória sincronizado com JSON.
 - **Git & GitHub:** Versionamento de código e organização do repositório.
 
-| Categoria | Tecnologias |
-|---|---|
-| **Back-end** | Node.js, Express.js |
-| **CLI / Testes** | Node.js `readline`, `fetch`, `curl` |
-| **Persistência** | JSON, Node.js `fs` |
-| **Versionamento** | Git, GitHub |
-
 ---
 
 ## 🤝 Desenvolvimento & Mentoria com IA
