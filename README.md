@@ -61,14 +61,45 @@ flowchart LR
 
 O servidor Express expõe as seguintes rotas na porta `3500`:
 
-| Método | Rota | Descrição | Corpo / Retorno |
-| :--- | :--- | :--- | :--- |
-| `GET` | `/` | Exibe informações da API, exemplos de uso e a lista de domínios permitidos. | `JSON` com guia rápido |
-| `GET` | `/links` | Lista todos os links encurtados salvos em `dados.json`, incluindo plataforma e cliques. | `JSON` (Array de links) |
-| `POST` | `/encurtar` | Cria um novo link curto via JSON (com `alias` opcional). | Body: `{ url, alias? }` → `201 Created` |
-| `GET` | `/encurtar` | Cria um novo link curto via *query params* (ideal para navegador e CLI). | `?url=...&alias=...` → `201 Created` |
-| `GET` | `/:codigo` | Incrementa o contador de cliques no `dados.json` e redireciona para a URL original. | `302 Redirect` ou `404` |
-| `DELETE` | `/links/:codigo` | Remove um link salvo pelo seu `codigo` e atualiza o `dados.json`. | Params: `codigo` → `200 OK` |
+| Método | Rota | Descrição | Entrada (Body / Query / Param) | Status & Retorno |
+| :--- | :--- | :--- | :--- | :--- |
+| `GET` | `/` | Exibe informações da API, exemplos de uso e a lista de domínios permitidos. | — | `200 OK` (JSON guia) |
+| `GET` | `/links` | Lista todos os links encurtados salvos em `dados.json`, incluindo plataforma e cliques. | — | `200 OK` (Array JSON) |
+| `POST` | `/encurtar` | Cria um novo link curto via JSON (com `alias` opcional). | **Body:** `{ "url": "...", "alias": "..." }` | `201 Created` / `400` / `409` |
+| `GET` | `/encurtar` | Cria um novo link curto via *query params* (atalho para navegador e CLI). | **Query:** `?url=...&alias=...` | `201 Created` / `400` / `409` |
+| `GET` | `/:codigo` | Incrementa o contador de cliques no `dados.json` e redireciona para a URL original. | **Param:** `codigo` | `302 Redirect` / `404` |
+| `DELETE` | `/links/:codigo` | Remove um link salvo pelo seu `codigo` e atualiza o `dados.json`. | **Param:** `codigo` | `200 OK` / `404` |
+
+> **Nota de design:** A rota `GET /encurtar` foi adicionada propositalmente como um atalho de usabilidade para facilitar testes rápidos direto na barra do navegador e no `cli.js`, mantendo o `POST /encurtar` como padrão REST principal.
+
+<details>
+<summary><b>📄 Ver exemplos de respostas JSON (Sucesso e Erros)</b></summary>
+
+**Sucesso ao encurtar (`201 Created`):**
+```json
+{
+  "mensagem": "Link encurtado com sucesso!",
+  "codigo": "nexsteam",
+  "linkCurto": "http://localhost:3500/nexsteam",
+  "urlOriginal": "https://github.com"
+}
+```
+
+**Erro de domínio não permitido (`400 Bad Request`):**
+```json
+{
+  "erro": "Domínio não permitido. Use links do GitHub, Vercel, Netlify, Render ou Railway."
+}
+```
+
+**Erro de apelido já existente (`409 Conflict`):**
+```json
+{
+  "erro": "Este código ou apelido já está em uso."
+}
+```
+
+</details>
 
 ---
 
