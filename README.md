@@ -10,13 +10,12 @@
 <p align="center">
   <a href="#-sobre-o-projeto">Sobre o Projeto</a> ·
   <a href="#️-funcionalidades">Funcionalidades</a> ·
-  <a href="#️-arquitetura">Arquitetura</a> ·
-  <a href="#-fluxo-da-arquitetura">Fluxo</a> ·
+  <a href="#-fluxo-da-arquitetura">Fluxo de Arquitetura</a> ·
   <a href="#-endpoints-da-api-rest">Endpoints</a> ·
-  <a href="#-como-executar-o-projeto-localmente">Como Executar</a> ·
+  <a href="#-como-executar-o-projeto-localmente">Como Executar o projeto localmente?</a> ·
   <a href="#️-tecnologias-utilizadas">Tecnologias</a> ·
-  <a href="#-estrutura-de-arquivos">Arquivos</a> ·
-  <a href="#-licença">Licença</a>
+  <a href="#-estrutura-de-arquivos">Estrutura de Arquivos</a> ·
+  <a href="#-licença">Licença do projeto</a>
 </p>
 
 > Uma API REST de encurtador de links focada em desenvolvedores, construída com **Node.js** e **Express.js**, com validação por *whitelist* de domínios (`GitHub`, `Vercel`, `Netlify`, `Render` e `Railway`), suporte a apelido personalizado (`alias`), contador de cliques, persistência local em JSON (`dados.json`) e um script CLI (`cli.js`) para testes rápidos no terminal.
