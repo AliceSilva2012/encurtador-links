@@ -7,6 +7,18 @@
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20Pro-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
+<p align="center">
+  <a href="#-sobre-o-projeto">Sobre o Projeto</a> ·
+  <a href="#️-funcionalidades">Funcionalidades</a> ·
+  <a href="#️-arquitetura">Arquitetura</a> ·
+  <a href="#-fluxo-da-arquitetura">Fluxo</a> ·
+  <a href="#-endpoints-da-api-rest">Endpoints</a> ·
+  <a href="#-como-executar-o-projeto-localmente">Como Executar</a> ·
+  <a href="#️-tecnologias-utilizadas">Tecnologias</a> ·
+  <a href="#-estrutura-de-arquivos">Arquivos</a> ·
+  <a href="#-licença">Licença</a>
+</p>
+
 > Uma API REST de encurtador de links focada em desenvolvedores, construída com **Node.js** e **Express.js**, com validação por *whitelist* de domínios (`GitHub`, `Vercel`, `Netlify`, `Render` e `Railway`), suporte a apelido personalizado (`alias`), contador de cliques, persistência local em JSON (`dados.json`) e um script CLI (`cli.js`) para testes rápidos no terminal.
 
 ---
