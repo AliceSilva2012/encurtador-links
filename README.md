@@ -12,7 +12,7 @@
   <a href="#️-funcionalidades">Funcionalidades</a> ·
   <a href="#-fluxo-da-arquitetura">Fluxo de Arquitetura</a> ·
   <a href="#-endpoints-da-api-rest">Endpoints</a> ·
-  <a href="#-como-executar-o-projeto-localmente">Como Executar o projeto localmente?</a> ·
+  <a href="#-como-executar-o-projeto-localmente">Como Executar o projeto localmente</a> ·
   <a href="#️-tecnologias-utilizadas">Tecnologias</a> ·
   <a href="#-estrutura-de-arquivos">Estrutura de Arquivos</a> ·
   <a href="#-licença">Licença do projeto</a>
