@@ -8,13 +8,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 <p align="center">
-  <a href="#-sobre-o-projeto">Sobre o Projeto</a> ·
-  <a href="#️-funcionalidades">Funcionalidades</a> ·
-  <a href="#-fluxo-da-arquitetura">Fluxo de Arquitetura</a> ·
+  <a href="#-sobre-o-projeto">Sobre</a> ·
+  <a href="#%EF%B8%8F-funcionalidades">Funcionalidades</a> ·
+  <a href="#-fluxo-da-arquitetura">Arquitetura</a> ·
   <a href="#-endpoints-da-api-rest">Endpoints</a> ·
   <a href="#-como-executar-o-projeto-localmente">Como Executar o projeto localmente</a> ·
-  <a href="#-estrutura-de-arquivos">Estrutura de Arquivos</a> ·
-  <a href="#-licença">Licença do projeto</a>
+  <a href="#-estrutura-de-arquivos">Estrutura</a> ·
+  <a href="#-licença">Licença</a>
 </p>
 
 > Uma API REST de encurtador de links focada em desenvolvedores, construída com **Node.js** e **Express.js**, com validação por *whitelist* de domínios (`GitHub`, `Vercel`, `Netlify`, `Render` e `Railway`), suporte a apelido personalizado (`alias`), contador de cliques, persistência local em JSON (`dados.json`) e um script CLI (`cli.js`) para testes rápidos no terminal.
